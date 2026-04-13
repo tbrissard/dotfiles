@@ -1,0 +1,16 @@
+[[language]]
+name = "rust"
+
+[language-server.rust-analyzer]
+command = "rust-analyzer"
+config.check.command = "clippy"
+
+[[language]]
+name = "toml"
+auto-format = true
+formatter = { command = "taplo", args = ["fmt", "-"] }
+
+[language-server.taplo.config]
+# Workaround for nonsense of being nonfunctional outside git directories
+# (https://github.com/helix-editor/helix/issues/3897#issuecomment-2361674437)
+root_dir = [".git", "*.toml"]

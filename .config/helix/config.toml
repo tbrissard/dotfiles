@@ -1,0 +1,8 @@
+theme = "horizon-dark"
+
+# activates case sensitivity in searches
+[editor]
+search.smart-case = false
+true-color = true
+line-number = "relative"
+bufferline = "always"
